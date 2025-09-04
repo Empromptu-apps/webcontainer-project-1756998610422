@@ -1,0 +1,10 @@
+# Allow all well-behaved crawlers
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+
+# Allow everything else
+Allow: /
